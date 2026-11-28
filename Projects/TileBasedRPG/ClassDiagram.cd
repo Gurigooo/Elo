@@ -1,0 +1,226 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Room">
+    <Position X="3.75" Y="0.5" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAARAAAABEABAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Room.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SpriteStats">
+    <Position X="12.5" Y="0.5" Width="6.25" />
+    <Members>
+      <Method Name="add_duration_effect" Hidden="true" />
+      <Method Name="changeAttack" Hidden="true" />
+      <Method Name="changeAttackAbs" Hidden="true" />
+      <Method Name="changeDefence" Hidden="true" />
+      <Method Name="changeDefenceAbs" Hidden="true" />
+      <Method Name="changeHealth" Hidden="true" />
+      <Method Name="changeHealthAbs" Hidden="true" />
+      <Method Name="changeStamina" Hidden="true" />
+      <Method Name="changeStaminaAbs" Hidden="true" />
+      <Method Name="draw" Hidden="true" />
+      <Method Name="findNumOf" Hidden="true" />
+      <Method Name="getAttack" Hidden="true" />
+      <Method Name="getDefence" Hidden="true" />
+      <Method Name="getHP" Hidden="true" />
+      <Method Name="getSprite" Hidden="true" />
+      <Method Name="getStamina" Hidden="true" />
+      <Method Name="operator&lt;" Hidden="true" />
+      <Method Name="operator==" Hidden="true" />
+      <Method Name="operator&gt;" Hidden="true" />
+      <Method Name="recalculate_stats" Hidden="true" />
+      <Method Name="setBaseAttack" Hidden="true" />
+      <Method Name="setBaseDefence" Hidden="true" />
+      <Method Name="setBaseHP" Hidden="true" />
+      <Method Name="setBaseStamina" Hidden="true" />
+      <Method Name="
+			  
+			  " Hidden="true" />
+      <Method Name="SpriteStats" Hidden="true" />
+      <Method Name="start_turn" Hidden="true" />
+    </Members>
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>ACRggABABEAAAAQAaFJIBQAGMBIAoACAgABgAEAARgI=</HashCode>
+      <FileName>SpriteStats.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Overworld">
+    <Position X="1.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAgAAJgAAAAAAABAAAEBEAAgAAAAAAAAAIABAAAE=</HashCode>
+      <FileName>Overworld.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="am::AniManager">
+    <Position X="3.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACQAAAQEAAAgQEAAICkAAAEAAAAAAACAACAACAAEAAA=</HashCode>
+      <FileName>AniManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DialogueBox">
+    <Position X="4" Y="0.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAGGIgAAAAABgAAAIAAFABASCHIEAARAAACAYEIBA=</HashCode>
+      <FileName>DialogueBox.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UIBox">
+    <Position X="7" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgQKEIAAIAQAAiAQAIAIhCCAAAEACAYAAAAAAAAACI=</HashCode>
+      <FileName>UIBox.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SelectMenu">
+    <Position X="24.5" Y="0.5" Width="1.5" />
+    <Members>
+      <Field Name="SELECTMENUHEIGHT" Hidden="true" />
+      <Field Name="SELECTMENUWIDTH_MINIMUM" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>JRACAEAABQASAABAQgJgAAiCAIAAIQAAEABBCIYEIAY=</HashCode>
+      <FileName>SelectMenu.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PlayerCard">
+    <Position X="12.25" Y="0.5" Width="2.25" />
+    <Members>
+      <Field Name="BIGTEXT" Hidden="true" />
+      <Field Name="effect_box_transparency" Hidden="true" />
+      <Field Name="effect_box_transparency_inc" Hidden="true" />
+      <Method Name="move" Hidden="true" />
+      <Method Name="PlayerCard" Hidden="true" />
+      <Field Name="PLAYERCARDHEADERCOLUMNHP" Hidden="true" />
+      <Field Name="PLAYERCARDHEADERCOLUMNSTAMINA" Hidden="true" />
+      <Field Name="PLAYERCARDHEIGHT" Hidden="true" />
+      <Field Name="PLAYERCARDWIDTH" Hidden="true" />
+      <Field Name="PLAYERHPROW" Hidden="true" />
+      <Field Name="PLAYERSTAMINAROW" Hidden="true" />
+      <Method Name="set_position" Hidden="true" />
+      <Field Name="SMALLTEXT" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAIBAAAAAiAABIAIgAAKGAgAAABoIlwQAMEACA=</HashCode>
+      <FileName>PlayerCard.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BattleScene">
+    <Position X="13.25" Y="0.5" Width="5.25" />
+    <Members>
+      <Field Name="backgroundSprite" Hidden="true" />
+      <Field Name="backgroundTexture" Hidden="true" />
+      <Field Name="battleEnd" Hidden="true" />
+      <Field Name="camera" Hidden="true" />
+      <Field Name="graceRatio" Hidden="true" />
+      <Field Name="information_returned" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>ggIwAgQCCkQAEAIAQAAAAGIQABAAABAKCAEAAAkAAIA=</HashCode>
+      <FileName>BattleScene.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Struct Name="ENTC::Component">
+    <Position X="6.75" Y="2.75" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAE=</HashCode>
+      <FileName>Entity.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="ENTC::Entity">
+    <Position X="4.25" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAEAAAAAAAAAACAAAAAAAAAAAAAEAAAAAAAAgA=</HashCode>
+      <FileName>Entity.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="ENTC::VelocityComponent">
+    <Position X="7.5" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAQAAAAAAAE=</HashCode>
+      <FileName>Entity.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="ENTC::SpriteComponent">
+    <Position X="0.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAABAAAAAAAAE=</HashCode>
+      <FileName>Entity.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="ENTC::CollisionComponent">
+    <Position X="4.25" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIE=</HashCode>
+      <FileName>Entity.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="ENTC::AnimationComponent">
+    <Position X="9.5" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAIAAAAIAAAAAAAAAAAAAAAAAAAAE=</HashCode>
+      <FileName>Entity.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="ENTC::PlayerControlledComponent">
+    <Position X="2.5" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Entity.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="ENTC::DialogueComponent">
+    <Position X="5.75" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Entity.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="Fighter">
+    <Position X="10.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAgAAAoAAAAAQAACAEAAAAAAAACEAAQAA=</HashCode>
+      <FileName>Fighter.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="Ability">
+    <Position X="9" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAACAIAACAAAgAAAIAAAAAAAgAAEAAAABgAAAAAAAA=</HashCode>
+      <FileName>Ability.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="EffectFactor">
+    <Position X="19.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACADAIEAAAAAAAAAAAAAAEAAQAFAAAAAgAgIAAEACA=</HashCode>
+      <FileName>EffectFactor.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="ActionBar">
+    <Position X="19.5" Y="0.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AARAAAAGIIAQAICAAIBAIAAAIQEAAAgAAAiAAKAB4AA=</HashCode>
+      <FileName>ActionBar.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Enum Name="BattleStates">
+    <Position X="0.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAQAAAgAAAAJAAAAAAAACAAAAAACA=</HashCode>
+      <FileName>BattleScene.h</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="States">
+    <Position X="3.25" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAEAAAAAAAAAAAIAAAAAAAAAAEAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>main.cpp</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

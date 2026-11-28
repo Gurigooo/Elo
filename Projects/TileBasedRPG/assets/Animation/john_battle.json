@@ -1,0 +1,19 @@
+{
+    "Sheet1":{
+        "sheet_n":"John_Battle",
+        "sheet_t":"spritesheets/idle-john.png",
+        "size":64,
+        "animations":{
+            "Idle":{
+                "num_frames":4,
+                "row":0,
+                "framePerSecond":8
+            },
+            "Attack":{
+                "num_frames":4,
+                "row":1,
+                "framePerSecond":8
+            }
+        }
+    }
+}

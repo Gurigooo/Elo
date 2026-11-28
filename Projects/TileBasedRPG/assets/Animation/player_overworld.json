@@ -1,0 +1,29 @@
+{
+    "Sheet1":{
+        "sheet_n":"Player_Overworld",
+        "sheet_t":"spritesheets/mc-move.png",
+        "size":64,
+        "animations":{
+            "Down":{
+                "num_frames":4,
+                "row":0,
+                "framePerSecond":8
+            },
+            "Up":{
+                "num_frames":4,
+                "row":1,
+                "framePerSecond":8
+            },
+           "Right":{
+                "num_frames":4,
+                "row":2,
+                "framePerSecond":8
+            },
+            "Left":{
+                 "num_frames":4,
+                 "row":3,
+                 "framePerSecond":8
+            }
+        }
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "player_start_room":"assets/Rooms/Room1.json",
+    "party":[
+        "Leo"
+    ],
+    "x":100,
+    "y":100
+}
